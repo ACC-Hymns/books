@@ -1743,91 +1743,143 @@
 		"notes": ["C4", "E3", "C3"]
 	},
 	"437": {
-		"title": "Örvendj világ",
-		"notes": ["D4", "F#4", "A3", "D3"]
+		"title": "Mért hallgat az én szám és szívem?",
+		"notes": ["G4", "E4", "G3", "C3"]
 	},
 	"438": {
-		"title": "Érett a búza",
-		"notes": ["Eb4", "G3", "Eb3"]
+		"title": "Mindenható, kit csillagmilliárd",
+		"notes": ["F4", "C4", "A3", "F3"]
 	},
 	"439": {
-		"title": "Fel, zengjünk boldogan",
-		"notes": ["G4", "B3", "G3"]
+		"title": "Jézus, hű megváltó",
+		"notes": ["F#4", "D4", "A3", "D3"]
 	},
 	"440": {
-		"title": "Itt e földi völgyben",
-		"notes": ["D4", "F#3", "D3"]
+		"title": "Megváltva, megmentve",
+		"notes": ["G4", "E4", "C4", "C3"]
 	},
 	"441": {
-		"title": "Ha Jézus eljön",
-		"notes": ["F4", "Db4", "Ab3", "Db3"]
+		"title": "Édes, otthoni táj",
+		"notes": ["C5", "A4", "F4", "F3", "F2"]
 	},
 	"442": {
-		"title": "Keresztyének, keljetek fel",
-		"notes": ["Bb3", "Bb2"]
+		"title": "Fenn, a mennyben öröm",
+		"notes": ["F4", "D4", "Bb3", "Bb2"]
 	},
 	"443": {
-		"title": "Fény ragyog a távolból",
-		"notes": ["D4"]
+		"title": "Gyarló vagyok",
+		"notes": ["F4", "D4", "Bb3", "Bb2"]
 	},
 	"444": {
-		"title": "Mikor fogylyait",
-		"notes": ["Bb4", "G4", "Bb3", "Eb3"]
-	},
-	"445": {
-		"title": "Élteteket áldozzátok",
-		"notes": ["B4", "G4", "D4"]
-	},
-	"446": {
-		"title": "Menj az oltalmával",
-		"notes": ["D4", "Bb3", "F3", "Bb2"]
-	},
-	"447": {
-		"title": "Ím hálát mondunk",
-		"notes": ["Eb4", "Eb3"]
-	},
-	"448": {
 		"title": "Nem tudom, mit hoz a holnap",
 		"notes": ["Bb3", "D3", "Bb2"]
 	},
+	"445": {
+		"title": "Csodálva, imádva tekintek",
+		"notes": ["F4", "D4", "Bb3", "Bb2"]
+	},
+	"446": {
+		"title": "Jézusom, rád, ha gondolok",
+		"notes": ["B4", "D4", "G3"]
+	},
+	"447": {
+		"title": "Mikor foglyait Sionnak",
+		"notes": ["Bb4", "G4", "Bb3", "Eb3"]
+	},
+	"448": {
+		"title": "Adj új erőt, Urunk",
+		"notes": ["D4", "B3", "G3"]
+	},
 	"449": {
-		"title": "Könyörülj Úr Isten rajtunk",
-		"notes": ["B4", "E4", "G3", "E3"]
+		"title": "Ó, légy mindig velem",
+		"notes": ["Ab4", "C4", "Eb3", "Ab2"]
 	},
 	"450": {
-		"title": "Egy nap ismét már elmúla",
-		"notes": ["E4", "C#4", "A3", "A2"]
+		"title": "Érett a búza",
+		"notes": ["Eb4", "G3", "Eb3"]
 	},
 	"451": {
-		"title": "Szép hazámba",
-		"notes": ["F#4", "D4"]
+		"title": "Van egy Megváltónk",
+		"notes": ["D4", "B3", "G3"]
 	},
 	"452": {
-		"title": "Hallod már ütött az óra",
-		"notes": ["F4", "A3", "F3"]
+		"title": "Lássék lelkemben",
+		"notes": ["G4", "Eb4", "Bb3", "Eb3"]
 	},
 	"453": {
+		"title": "Isten keze nélkül",
+		"notes": ["F4", "A3", "F3"]
+	},
+	"454": {
+		"title": "Fájdalom vagy aggódás ér",
+		"notes": ["A4", "F4", "C4", "F3"]
+	},
+	"455": {
+		"title": "Hozzám kiálts",
+		"notes": ["G4", "Eb4", "Bb3", "Eb3"]
+	},
+	"456": {
+		"title": "Isten hord karjain",
+		"notes": ["E4", "C4", "G3", "C3"]
+	},
+	"457": {
+		"title": "Itt, e földi völgyön",
+		"notes": ["D4", "F#3", "D3"]
+	},
+	"458": {
+		"title": "Légy csendben, lelkem",
+		"notes": ["A4", "F4", "C4", "F3"]
+	},
+	"459": {
+		"title": "Mit Isten ígért",
+		"notes": ["F4", "D4", "F3", "Bb2"]
+	},
+	"460": {
+		"title": "Szép hazámba, mennybe vágyom",
+		"notes": ["F#4", "D4"]
+	},
+	"461": {
+		"title": "Úgy vágyunk, Jézus!",
+		"notes": ["A4", "C4", "E3", "A2"]
+	},
+	"462": {
+		"title": "Közel van már az a nap",
+		"notes": ["Eb4", "C4", "Ab3", "Ab2"]
+	},
+	"463": {
+		"title": "Egy üdvöt, mely tökéletes",
+		"notes": ["D4", "F#3", "D3"]
+	},
+	"464": {
+		"title": "Ó, nézd, ajtódnál állok itt",
+		"notes": ["D4", "B3", "G3", "G2"]
+	},
+	"465": {
 		"title": "Ó, áldott éj",
 		"notes": ["F4", "Db4", "Ab3", "Db3"]
 	},
-	"454": {
-		"title": "Istenünk, Te alkottad meg",
-		"notes": ["D3"]
+	"466": {
+		"title": "A Golgotán, ott szenvedett",
+		"notes": ["D5"]
 	},
-	"455": {
-		"title": "Tékozló fiú",
-		"notes": ["B4"]
+	"467": {
+		"title": "Ha Jézus eljön",
+		"notes": ["F4", "Db4", "Ab3", "Db3"]
 	},
-	"456": {
-		"title": "Krisztus katonái, sorakozzatok",
-		"notes": ["C5", "A4", "F3"]
+	"468": {
+		"title": "Örvendj, világ",
+		"notes": ["D5", "F#4", "A3", "D3"]
 	},
-	"457": {
-		"title": "Ismerem Istenem égi",
-		"notes": ["G4", "D4", "Bb3", "G3"]
+	"469": {
+		"title": "Énekeljünk ma öröméneket",
+		"notes": ["D4", "F#3", "D3"]
 	},
-	"458": {
-		"title": "Megköszönjük néktek",
-		"notes": ["Eb4", "G3", "Eb3"]
+	"470": {
+		"title": "A szívünk hő imáját",
+		"notes": ["E4", "C#4", "A3"]
+	},
+	"471": {
+		"title": "Menj az oltalmával",
+		"notes": ["D4", "Bb3", "F3", "Bb2"]
 	}
 }
